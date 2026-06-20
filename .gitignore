@@ -1,0 +1,29 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.production
+.env.staging
+appsettings.Local.json
+
+# Build output
+**/bin/
+**/obj/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vs/
+.idea/
+.claude/
+*.user
+*.suo
+
+# Claude Code — commit commands/ and settings.json, ignore personal local settings
+.claude/settings.local.json
+
+# EF
+*.db
+*.db-shm
+*.db-wal
